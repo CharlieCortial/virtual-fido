@@ -1,11 +1,11 @@
 module github.com/bulwarkid/virtual-fido
 
-go 1.19
+go 1.24.0
 
 require (
 	github.com/fxamacker/cbor/v2 v2.4.0
 	github.com/spf13/cobra v1.5.0
-	golang.org/x/crypto v0.22.0
+	golang.org/x/crypto v0.45.0
 )
 
 require (
